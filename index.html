@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Name Translator</title>
+    <meta name="description" content="Translate your English name into various global languages instantly.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="bg-animation">
+        <div id="stars"></div>
+        <div id="stars2"></div>
+        <div id="stars3"></div>
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="app-container">
+        <header class="glass-panel main-header">
+            <div class="logo">
+                <i class="fa-solid fa-language fa-bounce" style="--fa-animation-duration: 3s;"></i>
+                <h1>Name<span>Verse</span></h1>
+            </div>
+            <p>Discover how your name is written across the globe</p>
+        </header>
+
+        <section class="input-section glass-panel">
+            <div class="input-wrapper">
+                <i class="fa-solid fa-user icon-left"></i>
+                <input type="text" id="nameInput" placeholder="Enter your name (e.g. John, Anvith)..." autocomplete="off">
+                <button id="translateBtn" class="primary-btn">
+                    <span>Translate</span>
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </button>
+            </div>
+            <div id="errorMsg" class="error-msg">Please enter a valid name.</div>
+        </section>
+
+        <div id="loadingIndicator" class="loading-state">
+            <div class="loader">
+                <div class="circle"></div>
+                <div class="circle"></div>
+                <div class="circle"></div>
+            </div>
+            <p>Translating to 12 languages...</p>
+        </div>
+
+        <section class="results-section">
+            <div id="resultsGrid" class="results-grid">
+                <!-- Translation cards will be injected here -->
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
